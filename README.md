@@ -23,7 +23,8 @@ Current version **1.1.0**. `build.sh` reads the version out of
 Download the latest build from [GitHub Releases](https://github.com/platonic-solid/katlab/releases).
 
 The release is a universal macOS app (Apple Silicon + Intel, macOS 13 or later),
-ad-hoc signed.
+ad-hoc signed. Because it is ad-hoc signed and not notarized, macOS may require
+right-click → **Open** the first time.
 
 ```
 open build/KATLab.app
