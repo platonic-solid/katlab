@@ -15,6 +15,16 @@ character LCD, and an inspector for the selected pad. The pad outlines are store
 as compact contour data in `Sources/Traced.swift` so the on-screen board keeps the
 instrument's proportions.
 
+## Screenshots
+
+Actual app, running with the built-in Demo Kit:
+
+![KATLab main window](docs/screenshot-main.png)
+
+![KATLab about panel](docs/screenshot-about.png)
+
+![KATLab MIDI monitor](docs/screenshot-monitor.png)
+
 Current version **1.1.0**. `build.sh` reads the version out of
 `Sources/Version.swift`, so the title bar, About panel and bundle agree.
 
