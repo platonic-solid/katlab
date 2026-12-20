@@ -20,6 +20,8 @@ Current version **1.1.0**. `build.sh` reads the version out of
 
 ## Run it
 
+Download the latest build from [GitHub Releases](https://github.com/platonic-solid/katlab/releases).
+
 The release is a universal macOS app (Apple Silicon + Intel, macOS 13 or later),
 ad-hoc signed.
 
