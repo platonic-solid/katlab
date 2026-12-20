@@ -1,0 +1,7 @@
+# Build output and local caches
+build/
+.mc/
+__pycache__/
+
+# macOS
+.DS_Store
