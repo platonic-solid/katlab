@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" font-family="Helvetica, Arial, sans-serif" role="img" aria-labelledby="ktg kdg">
+  <title id="ktg">From a pad hit to sound — how KATLab works</title>
+  <desc id="kdg">A pad hit on the drumKAT EZ sends a MIDI note over USB. KATLab maps the note to a pad, plays its sample or synthesized drum through a 32-voice audio engine, and updates the on-screen instrument.</desc>
+  <rect width="1200" height="720" fill="#fbf9f5"/>
+  <text x="40" y="46" font-size="25" font-weight="700" fill="#1d2733">From a pad hit to sound — how KATLab works</text>
+  <text x="40" y="70" font-size="13.5" fill="#5b6570">The drumKAT EZ sends notes, not sound. KATLab is the small native Mac app that turns those notes into audio — no DAW required.</text>
+
+  <!-- hardware -->
+  <rect x="40" y="104" width="252" height="150" rx="14" fill="#1d2733"/>
+  <text x="60" y="132" font-size="13.5" font-weight="700" fill="#fff">drumKAT EZ hardware</text>
+  <g font-size="12" fill="#c6d2dc">
+    <text x="60" y="156">10 rubber pads</text>
+    <text x="60" y="174">6 trigger inputs</text>
+    <text x="60" y="192">16×2 character LCD</text>
+    <text x="60" y="216" fill="#9fb4c7">each hit sends a MIDI note</text>
+    <text x="60" y="232" fill="#9fb4c7">over USB — just a number</text>
+  </g>
+  <path d="M292 180 H 350" stroke="#5b6b7a" stroke-width="2.6" fill="none" marker-end="url(#ka)"/>
+  <text x="296" y="170" font-size="11" fill="#5b6b7a">USB-MIDI</text>
+
+  <!-- KATLab app -->
+  <rect x="360" y="104" width="800" height="150" rx="14" fill="#fff" stroke="#d8d2c4"/>
+  <text x="380" y="132" font-size="13.5" font-weight="700" fill="#1d2733">KATLab — the macOS app</text>
+  <g font-size="12" fill="#33414d">
+    <rect x="380" y="146" width="170" height="60" rx="9" fill="#eef3f8" stroke="#c9d6e2"/>
+    <text x="394" y="168" font-weight="700">CoreMIDI in</text>
+    <text x="394" y="186" font-size="11.5">listens to every source;</text>
+    <text x="394" y="200" font-size="11.5">notes + velocity + channel</text>
+
+    <path d="M550 176 H 578" stroke="#8aa0b2" stroke-width="2" fill="none" marker-end="url(#ka)"/>
+
+    <rect x="584" y="146" width="196" height="60" rx="9" fill="#eef3f8" stroke="#c9d6e2"/>
+    <text x="598" y="168" font-weight="700">note → pad</text>
+    <text x="598" y="186" font-size="11.5">the kit's note map</text>
+    <text x="598" y="200" font-size="11.5">(or "learn" one hit at a time)</text>
+
+    <path d="M780 176 H 808" stroke="#8aa0b2" stroke-width="2" fill="none" marker-end="url(#ka)"/>
+
+    <rect x="814" y="146" width="326" height="60" rx="9" fill="#eef3f8" stroke="#c9d6e2"/>
+    <text x="828" y="168" font-weight="700">the pad's sound</text>
+    <text x="828" y="186" font-size="11.5">a sample (velocity layers, choke group) or one of</text>
+    <text x="828" y="200" font-size="11.5">13 synthesized drums · per-pad gain / pan / tune</text>
+
+    <rect x="380" y="216" width="760" height="26" rx="8" fill="#e9f2ec"/>
+    <text x="394" y="234" font-size="12" fill="#23552f">Audio engine: 32-voice pool → velocity response curve → system default audio output → speakers</text>
+  </g>
+
+  <path d="M1000 254 V 288" stroke="#5b6b7a" stroke-width="2.6" fill="none" marker-end="url(#ka)"/>
+  <text x="1010" y="276" font-size="11" fill="#5b6b7a">sound</text>
+
+  <!-- window row -->
+  <rect x="40" y="300" width="560" height="176" rx="14" fill="#fff" stroke="#d8d2c4"/>
+  <text x="62" y="330" font-size="13.5" font-weight="700" fill="#1d2733">The window is the instrument</text>
+  <g font-size="12" fill="#33414d">
+    <text x="62" y="354">• ten pad outlines stored as measured contour data · six trigger inputs</text>
+    <text x="62" y="374">• 16×2 LCD · inspector for the selected pad · status bar</text>
+    <text x="62" y="394">• click a pad → plays it and selects it for editing</text>
+    <text x="62" y="414">• hit a real pad → plays its sound and flashes the pad on screen</text>
+    <text x="62" y="434">• drag a .wav / .aiff / .mp3 onto a pad → assigns that sample</text>
+    <text x="62" y="454">• panel / panel off · front / back · monitor (MIDI arriving)</text>
+  </g>
+
+  <rect x="620" y="300" width="540" height="176" rx="14" fill="#fff" stroke="#d8d2c4"/>
+  <text x="642" y="330" font-size="13.5" font-weight="700" fill="#1d2733">Where the sounds come from</text>
+  <g font-size="12" fill="#33414d">
+    <text x="642" y="354">• 13 built-in synthesized drums (works before you load anything)</text>
+    <text x="642" y="374">• your own samples — drag onto a pad, or "choose sample…"</text>
+    <text x="642" y="394">• SoundFont .sf2 / .dls · macOS built-in GM drums</text>
+    <text x="642" y="414">• a folder of samples — filenames decide the pads</text>
+    <text x="642" y="434">• Ableton Drum Racks (.adg) from the installed Live library</text>
+    <text x="642" y="454">• machine banks: folders under ~/Library/Application Support/KATLab/banks/</text>
+  </g>
+
+  <!-- kits + extras -->
+  <rect x="40" y="494" width="1120" height="100" rx="14" fill="#1d2733"/>
+  <text x="62" y="522" font-size="13.5" font-weight="700" fill="#fff">Kits, curves and the one thing that surprises people: "learn"</text>
+  <g font-size="12" fill="#c6d2dc">
+    <text x="62" y="546">A kit is plain JSON (~/Library/Application Support/KATLab/kits/): up to 10 pads + 6 triggers, note numbers, sample paths, gain/pan/tune, curves.</text>
+    <text x="62" y="566">Per-pad velocity response curve: drag the ends, "shape" the middle, or "calibrate" by hitting the pad 8 times soft → hard. "reset" → straight line.</text>
+    <text x="62" y="584">The drumKAT sends whatever note numbers its loaded kit defines → if a pad plays the wrong sound, select the pad you want, click "learn", hit the physical pad once.</text>
+  </g>
+
+  <!-- limits -->
+  <rect x="40" y="608" width="1120" height="92" rx="12" fill="#fff7e8" stroke="#e6c98a"/>
+  <text x="62" y="634" font-size="12.5" font-weight="700" fill="#6b4e13">What it is not</text>
+  <text x="62" y="654" font-size="12" fill="#5c4a22">Unofficial fan-made (no manufacturer affiliation; no manual, firmware, factory samples or artwork bundled). macOS-only, SwiftUI/AppKit + AVFoundation + CoreMIDI.</text>
+  <text x="62" y="674" font-size="12" fill="#5c4a22">Notes only (no CC except foot/breath; can't change the unit's trigger curves, thresholds or kits). One audio output. .sfz and .syx not importable.</text>
+
+  <defs>
+    <marker id="ka" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#5b6b7a"/>
+    </marker>
+  </defs>
+</svg>

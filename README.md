@@ -1,5 +1,7 @@
 # KATLab
 
+> **New here?** Read the [plain-English explainer](EXPLAINER.md) — the big picture, diagrams and screenshots — or the [agent notes](AGENTS.md).
+
 A small, independent macOS host for the **drumKAT EZ** USB-MIDI pad controller.
 Plug the pad in, launch KATLab, hit pads — sound comes out, with no DAW involved.
 
